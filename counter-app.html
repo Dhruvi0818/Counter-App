@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Tally Counter</title>
+</head>
+
+<body>
+
+  <div class="device">
+    <div class="device-header">
+      <span class="brand">Tally &middot; No.7</span>
+      <span class="rivet"></span>
+    </div>
+
+    <div class="display-frame">
+      <div class="digits" id="digits"></div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-small" id="decBtn" aria-label="Decrease count">&minus;</button>
+      <button class="btn btn-increment" id="incBtn">PRESS TO COUNT</button>
+    </div>
+
+    <div class="footer-row">
+      <span id="statusText">Ready</span>
+      <button id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
